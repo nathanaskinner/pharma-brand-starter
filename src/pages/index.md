@@ -11,8 +11,8 @@ sections:
     heading: Make room for the life you want!
     body: Fictiva is a fictional once-weekly prescription medicine. This demo shows
       how a real brand site is structured, reviewed and built.
-    image: /assets/images/alex-guillaume-gu3pd-ccmbk-unsplash.jpg
-    alt: A woman running along a rocky ridge, silhouetted against the setting sun
+    image: /assets/images/aaron-blanco-tejedor-3gBiL6dT1t8-unsplash.jpg
+    alt: a person sitting in a hammock tent watching the sunrise over a lake
     cta:
       label: See if Fictiva is right for you
       url: /treatment/is-fictiva-right-for-me.html
@@ -22,11 +22,11 @@ sections:
   - _type: stat-row
     heading: What people saw in the (fictional) clinical study
     stats:
+      - value: 68 wks
+        label: Length of the sample study
       - value: 1×
         label: Once-weekly dose
         at home:
-      - value: 68 wks
-        label: Length of the sample study
       - value: 2 forms
         label: Pen and pill options
     footnote: Sample figures for demonstration only. Real results statements are
