@@ -1,6 +1,6 @@
 # Pharma Brand Starter (Eleventy)
 
-A static-site starter for small and mid-size pharma brand sites, built with **Eleventy 3**. The demo content is for **Fictiva™ (fictivatide), a fictional product**. Every word and number is placeholder material. Images are generated placeholders, except the homepage photos and the Cost and savings hero, which come from Unsplash (see [Image credits](#image-credits)).
+A static-site starter for small and mid-size pharma brand sites, built with **Eleventy 3**. The demo content is for **Fictiva™ (fictivatide), a fictional product**. Every word and number is placeholder material. Images are generated placeholders, except the photos from Unsplash (see [Image credits](#image-credits)).
 
 It shows a production-style setup for a regulated consumer site: section-based pages, a single source for Important Safety Information (ISI), job codes on every page, shared articles published in multiple hubs, MLR-friendly staging, and a build that fails when compliance rules are broken.
 
@@ -89,7 +89,7 @@ sections:
 
 ## Image credits
 
-The homepage photos and the Cost and savings hero are used under the [Unsplash License](https://unsplash.com/license). They are cropped to 1600×1000.
+These photos are used under the [Unsplash License](https://unsplash.com/license). They are cropped or resized to 1600 px wide.
 
 | File | Photo | Photographer |
 |---|---|---|
@@ -98,3 +98,7 @@ The homepage photos and the Cost and savings hero are used under the [Unsplash L
 | `home-hiking.jpg` | [Hikers on the W trek, Chile](https://unsplash.com/photos/Yizrl9N_eDA) | Toomas Tartes |
 | `home-paddling.jpg` | [Down the river](https://unsplash.com/photos/6F98shIQysI) | Razvan Chisu |
 | `alex-guillaume-gu3pd-ccmbk-unsplash.jpg` | [White van on a grassy field](https://unsplash.com/photos/gu3Pd-Ccmbk) | Alex Guillaume |
+| `aaron-blanco-tejedor-3gBiL6dT1t8-unsplash.jpg` | [Tree tent by a lake at sunset](https://unsplash.com/photos/3gBiL6dT1t8) | Aaron Blanco Tejedor |
+| `chris-leipelt-44Q19JsipxI-unsplash.jpg` | [Hiker resting on a cliff edge](https://unsplash.com/photos/44Q19JsipxI) | Chris Leipelt |
+| `clay-banks--0lNuRmGRQQ-unsplash.jpg` | [Fly fishing in a river](https://unsplash.com/photos/-0lNuRmGRQQ) | Clay Banks |
+| `denago-ebikes-bVzx-CRK5sE-unsplash.jpg` | [Mountain bikers on a forest trail](https://unsplash.com/photos/bVzx-CRK5sE) | Denago eBikes |
